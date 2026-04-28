@@ -11,7 +11,9 @@ import SwiftUI
 struct PhonebookTutorialTwoApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            @StateObject var manager = PhonebookManager()
+            ContentView(phonebookManager: manager)
+
         }
     }
 }
